@@ -1,0 +1,161 @@
+🏋️‍♂️ GymPro+ — O Aplicativo Premium para Ginásios Modernos
+🌟 Visão Geral
+
+O GymPro+ é um aplicativo premium de gestão e experiência para ginásios, academias e estúdios de fitness, desenvolvido para transformar a forma como os membros treinam, os gestores administram e os treinadores acompanham resultados.
+A plataforma integra gestão completa, treinos inteligentes, pagamentos digitais, engajamento contínuo e análises avançadas, tudo num único ecossistema digital.
+
+💎 Modelo de Subscrição
+
+🎁 30 dias grátis para novos clientes
+
+💳 Após o período gratuito: 10.000 MT/mês
+
+Renovação automática
+
+Planos personalizados para ginásios pequenos, médios e premium
+
+📱 Funcionalidades para Alunos (Mobile App)
+🏃 Treinos Personalizados
+
+Planos de treino criados por instrutores
+
+Treinos adaptativos conforme desempenho
+
+Exercícios com vídeo demonstrativo
+
+Histórico completo de treinos
+
+🧠 Inteligência Artificial Integrada
+
+Sugestão automática de treinos
+
+Ajuste de carga e repetições
+
+Alertas de overtraining
+
+Recomendações baseadas em objetivos
+
+🍎 Nutrição e Bem-Estar
+
+Planos alimentares personalizados
+
+Contador de calorias e macros
+
+Integração com nutricionistas
+
+Lembretes de hidratação e refeições
+
+⏱️ Check-in Digital
+
+QR Code para entrada no ginásio
+
+Histórico de presença
+
+Bloqueio automático por mensalidade em atraso
+
+📊 Acompanhamento de Resultados
+
+Evolução de peso, medidas e força
+
+Gráficos intuitivos
+
+Metas e conquistas
+
+Relatórios semanais e mensais
+
+🔔 Notificações Inteligentes
+
+Lembretes de treino
+
+Aviso de renovação de mensalidade
+
+Mensagens motivacionais
+
+Promoções e eventos
+
+🧑‍🏫 Funcionalidades para Instrutores
+
+Gestão de alunos
+
+Criação e edição de planos de treino
+
+Feedback em tempo real
+
+Comunicação direta com alunos
+
+Agenda de aulas e PT
+
+🧾 Funcionalidades para Gestão (Painel Administrativo Web)
+🏢 Gestão Completa do Ginásio
+
+Cadastro de alunos, planos e pacotes
+
+Gestão de mensalidades e contratos
+
+Controlo de acessos
+
+Gestão de turmas e horários
+
+💰 Pagamentos Integrados
+
+M-Pesa
+
+e-Mola
+
+Transferências bancárias
+
+Pagamentos recorrentes
+
+Faturas e recibos automáticos
+
+📈 Relatórios e Analytics
+
+Receita diária, semanal e mensal
+
+Taxa de retenção de alunos
+
+Frequência por horário
+
+Performance de instrutores
+
+Previsão de receitas futuras
+
+🔐 Segurança e Permissões
+
+Perfis de utilizadores (admin, instrutor, receção)
+
+Logs de atividade
+
+Backup automático
+
+Proteção de dados (GDPR-like)
+
+🔔 Automação e Retenção
+
+Lembretes automáticos de pagamento
+
+Bloqueio e desbloqueio automático
+
+Campanhas de retenção
+
+Mensagens personalizadas
+
+Programas de fidelização
+
+🌐 Integrações Avançadas
+
+Wearables (opcional)
+
+Sistemas de controlo de acesso
+
+APIs abertas para parceiros
+
+Marketing (SMS, WhatsApp, Email)
+
+🧠 Benefícios para o Ginásio
+
+✔ Redução de inadimplência
+✔ Aumento da retenção
+✔ Experiência premium para alunos
+✔ Gestão centralizada
+✔ Decisões baseadas em dados
